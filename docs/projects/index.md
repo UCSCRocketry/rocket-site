@@ -40,7 +40,7 @@ hide:
 </div>
 </section>
 
-<section>
+<section id="research-development">
 <h2>Research &amp; Development</h2>
 <div class="rd-pair">
 <div><h3>Thrust Vector Control (TVC)</h3>
@@ -50,7 +50,7 @@ hide:
 </div>
 </section>
 
-<section>
+<section id="certification">
 <h2>Level 1 certification</h2>
 <p>Interested in flying a rocket of your own? Our certification leads help students work toward their first high-power rocketry certification alongside other members.</p>
 <a href="../#join">Join the team →</a>

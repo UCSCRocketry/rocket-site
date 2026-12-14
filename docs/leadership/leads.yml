@@ -1,101 +1,106 @@
 executive:
-  - id: teodor
-    name: Teodor Langan
-    position: President
-    short_bio: 4th Year Robotics Engineer
-    socials:
-
-  - id: alexander
-    name: Alexander Daltchev
-    position: Vice President
-    short_bio: 4th Year Business Management Economics (Accounting)
-    socials:
-
+- id: teodor
+  name: Teodor Langan
+  position: President
+  short_bio: 4th year · Robotics Engineering
+  socials: null
+- id: alexander
+  name: Alexander Daltchev
+  position: Vice President
+  short_bio: 4th year · Business Management Economics (Accounting)
+  socials: null
 operation:
-  - id: hunter
-    name: Hunter Sanjabi
-    position: Lab Safety Officer
-    short_bio: 2nd Year Robotics Engineer
-    socials:
-
-  - id: purvi
-    name: Purvi Patil
-    position: Finance
-    short_bio: 2nd Year Robotics Engineer
-    socials:
-
-  - id: poorvi
-    name: Poorvi Sharma
-    position: Outreach
-    short_bio: 3rd Year Computer Science
-    socials:
-
+- id: hunter
+  name: Hunter Sanjabi
+  position: Lab Safety Officer
+  short_bio: 2nd year · Robotics Engineering
+  socials: null
+- id: purvi
+  name: Purvi Patil
+  position: Finance & Business
+  short_bio: 2nd year · Robotics Engineering
+  socials: null
+- id: poorvi
+  name: Poorvi Sharma
+  position: Outreach
+  short_bio: 3rd year · Computer Science
+  socials: null
 competition:
-  - id: matthew
-    name: Matthew Horowitz
-    position: Vehicle
-    short_bio: 2nd Year Molecular, Cell & Developmental Biology
-    socials:
-
-  - id: fil
-    name: Filipp Khabur
-    position: Simulations
-    short_bio: 3rd Year Computer Science
-    socials:
-
-  - id: julia
-    name: Julia Barbera
-    position: Avionics
-    short_bio: 4th Year Electrical Engineer
-    socials:
-      linkedin: https://linkedin.com/in/JuliaBarbera
-      github: https://github.com/JuliaFishBarbera
-      website: https://jbarbera.space
-    avionics:
-      - id: rachelle
-        name: Rachelle Wang
-        position: Avionics Hardware
-        short_bio: 2nd Year Electrical Engineer
-      - id: ruhmit
-        name: Ruhmit Sahu
-        position: Avionics Hardware
-        short_bio: 2nd Year Computer Science + Electrical Engineer
-        socials: 
-      - id: joe 
-        name: Joe Cai
-        position: Avionics Software
-        short_bio: 3rd Year Computer Science
-        socials:
-
-  - id: oscar
-    name: Oscar Huth
-    position: Payload 
-    short_bio: 2nd Year Robotics Engineer
-    socials:
-    payload: # add subleads eventually
-
+- id: matthew
+  name: Matthew Horowitz
+  position: Vehicle
+  short_bio: 2nd year · Molecular, Cell & Developmental Biology
+  socials: null
+- id: fil
+  name: Filipp Khabur
+  position: Simulations
+  short_bio: 3rd year · Computer Science
+  socials: null
+- id: julia
+  name: Julia Barbera
+  position: Avionics
+  short_bio: 4th year · Electrical Engineering
+  socials:
+    linkedin: https://linkedin.com/in/JuliaBarbera
+    github: https://github.com/JuliaFishBarbera
+    website: https://jbarbera.space
+  avionics:
+  - id: rachelle
+    name: Rachelle Wang
+    position: Electrical
+    short_bio: 2nd year · Electrical Engineering
+  - id: ruhmit
+    name: Ruhmit Sahu
+    position: Electrical
+    short_bio: 2nd year · Computer Science + Electrical Engineering
+    socials: null
+  - id: joe
+    name: Joe Cai
+    position: Flight Software
+    short_bio: 3rd year · Computer Science
+    socials: null
+  - ref: alejandro
+    position: Ground Software
+- id: oscar
+  name: Oscar Huth
+  position: Payload
+  short_bio: 2nd year · Robotics Engineering
+  socials: null
+  payload:
+  - name: Nicole Sawano
+    position: Mechanical Integration
+  - name: Sam Oakes
+    position: Mechanical Integration
+  - name: Kyle Chen
+    position: Embedded Systems
 rnd:
-  - id: harry
-    name: Harry Whalen
-    position: Thrust Vector Control and Liquids
-    short_bio: 3rd Year Computer Science
-    socials:
-      linkedin: https://www.linkedin.com/in/harrywhalen/
-      github: https://github.com/harrywhalen
-    tvc: # if want to add subleads add below (see payload/avionics for ref)
-
+- id: harry
+  name: Harry Whalen
+  position: TVC & Liquids
+  short_bio: 3rd year · Computer Science
+  socials:
+    linkedin: https://www.linkedin.com/in/harrywhalen/
+    github: https://github.com/harrywhalen
+  tvc:
+  - name: David Kim
+    position: Electrical
+  - name: Maxwell Henderson
+    position: Onboarding & Controls
+  - name: Conor Ashdown
+    position: Liquids Science
+  - name: Gavin Rouillard
+    position: Chemical & Fuel Systems
 cert:
-  - id: abbi
-    name: Abbi Hui
-    position: L1 Certification Lead
-    short_bio: 2nd year Astrophysics
-    socials:
-
-  - id: alejandro
-    name: Alejandro Estrella
-    position: L1 Certification Lead
-    short_bio: 2nd year Computer Science
-    socials: 
+- id: abbi
+  name: Abbi Hui
+  position: L1 Certification Lead
+  short_bio: 2nd year · Astrophysics
+  socials: null
+- id: alejandro
+  name: Alejandro Estrella
+  position: L1 Certification Lead
+  short_bio: 2nd year · Computer Science
+  socials: null
 
 unc:
   - id: hennessy

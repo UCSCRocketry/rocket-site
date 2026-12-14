@@ -759,3 +759,61 @@
   .sim-page .vehicle-hero,.sim-work { grid-template-columns:1fr; }
   .sim-viewer { padding:0 .8rem .8rem; }
 }
+
+.roster { max-width:55rem; margin:1.25rem auto 3rem; }
+.roster header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; }
+.roster header small { font-weight:700; letter-spacing:.1em; color:var(--md-accent-fg-color); }
+.roster header h1 { font-size:clamp(2.25rem,6vw,3.6rem); margin:0; line-height:1.1; font-weight:700; letter-spacing:-.045em; color:white; }
+.roster a { font-weight:600; }
+.roster section,.roster-alumni { margin-top:2rem; padding-top:1.5rem; border-top:1px solid #ffffff30; scroll-margin-top:4rem; }
+.roster h2 { margin:0 0 1rem; font-size:clamp(1.28rem,3vw,1.7rem); letter-spacing:-.02em; font-weight:600; }
+.roster-grid,.roster-cert,.roster-teams,.roster-rd,.roster-rd .roster-list { display:grid; gap:1rem; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.roster-card { background:#11131b; border-radius:.7rem; overflow:hidden; }
+.roster-card img { display:block; width:100%; aspect-ratio:1; object-fit:cover; height:auto; object-position:50% 35%; }
+.roster-card > div { padding:.85rem; }
+.roster h3 { margin:0; line-height:1.2; font-size:1.04rem; color:white; font-weight:650; }
+.roster .roster-role { display:block; margin-top:.28rem; color:var(--md-accent-fg-color); font-size:.84rem; line-height:1.35; font-weight:600; }
+.roster-card p,.roster-list small { display:block; color:#c5c6d1; font-size:.75rem; line-height:1.4; margin:.4rem 0 0; }
+.roster .socials { display:flex; flex-wrap:wrap; margin:.3rem 0 -.4rem -.45rem; }
+.roster .socials a { display:grid; place-items:center; width:42px; height:44px; }
+.roster .socials svg,.roster .socials .personal-website:before { width:21px!important; height:21px!important; }
+.roster-teams { margin-top:1.5rem; gap:2rem; }
+.roster-teams h3 { margin-bottom:.6rem; }
+.roster-list > div { display:flex; gap:.8rem; align-items:center; padding:.6rem 0; border-top:1px solid #ffffff24; }
+.roster-list img,.roster-initials { width:3.2rem; height:3.2rem; border-radius:50%; object-fit:cover; flex:none; }
+.roster-initials { display:grid; place-items:center; font-weight:600; background:#35254d; color:#efcaff; }
+.roster-list strong,.roster-list div span:not(.roster-initials) { display:block; font-size:.87rem; }
+.roster-list div span:not(.roster-initials) { color:#e3b7ff; font-size:.8rem; }
+.roster-list small { margin-top:.1rem; }
+.roster-rd { grid-template-columns:1fr 2fr; gap:2rem; }
+.roster-rd .roster-list { align-content:center; }
+.roster-cert .roster-card,.roster-rd .roster-card { display:flex; align-items:center; }
+.roster-cert img,.roster-rd .roster-card img { width:40%; align-self:stretch; height:auto; min-height:9rem; }
+.roster-alumni { display:block; }
+@media(min-width:801px) {
+ .roster-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+ #operation-leads { grid-template-columns:repeat(5,minmax(0,1fr)); scroll-margin-top:4rem; }
+}
+@media(max-width:1000px) {
+ .roster-rd { grid-template-columns:1fr; gap:1rem; }
+ .roster-rd .roster-card img { max-width:9rem; }
+}
+@media(max-width:800px) {
+ .roster-grid,.roster-cert { gap:.7rem; }
+ .roster-card > div { padding:.65rem; }
+ .roster h3 { font-size:.95rem; }
+ .roster .roster-role { font-size:.8rem; }
+ .roster-cert .roster-card { display:block; }
+ .roster-cert img { width:100%; min-height:0; }
+ .roster .socials a { width:38px; }
+ #operation-leads .roster-card:last-child { grid-column:1/-1; display:flex; align-items:center; }
+ #operation-leads .roster-card:last-child img { width:32%; }
+}
+@media(max-width:650px) {
+ .roster-teams,.roster-rd .roster-list { grid-template-columns:1fr; gap:0; }
+ .roster-teams { gap:1.4rem; }
+}
+.roster-card img.roster-hunter { object-position:50% 90%; }
+.roster-card img.roster-abbi { object-position:50% 0; }
+.roster-card img.roster-alejandro { object-position:50% 12%; }
+.projects-overview :is(#research-development,#certification) { scroll-margin-top:4rem; }
