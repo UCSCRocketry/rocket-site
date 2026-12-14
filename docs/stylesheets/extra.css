@@ -99,9 +99,12 @@
   background-color: var(--md-accent-fg-color--light);
 }
 
-/* Remove site title from header */
-.md-header__title span {
-  display: none !important;
+/* The desktop logo already names the team. Keep the title on smaller screens. */
+@media (min-width: 76.25em) {
+  .md-header__title span { display:none; }
+}
+@media (max-width: 76.24em) {
+  .md-header__title { margin-inline:.3rem; font-size:.86rem; }
 }
 
 /* Embiggen logo */
@@ -198,7 +201,11 @@
 /* --- Scroll Down Arrow --- */
 .scroll-down {
   position: absolute;
-  bottom: 20px;
+  display:grid;
+  width:44px;
+  height:44px;
+  place-items:center;
+  bottom: 10px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 3;
@@ -288,18 +295,27 @@
   }
 }
 
+.sponsor-grid a {
+  display:grid;
+  place-items:center;
+  width:100%;
+  padding:.8rem;
+  border-radius:.55rem;
+}
 .sponsor-grid img {
-  max-width: 100%;
-  height: auto;
+  width:100%;
+  max-width:12rem;
+  height:clamp(4rem,11vw,8rem);
+  object-fit:contain;
   border-radius: 15px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
   filter: brightness(0) invert(1);
 }
 
-.sponsor-grid a:is(:hover, :focus-visible) img {
-  transform: scale(1.05);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-  filter: none;
+.sponsor-grid a:is(:hover, :focus-visible) img { filter: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .sponsor-grid img { transition: filter 300ms ease, transform 220ms ease; }
+  .sponsor-grid a:is(:hover, :focus-visible) img { transform: scale(1.035); }
 }
 
 /* Section styling for better spacing */
@@ -583,6 +599,7 @@
   .home-projects { grid-template-columns:repeat(2,minmax(0,1fr)) }
 }
 .home-projects img[src$="blaze-nt.webp"] { object-fit:contain }
+:is(.home-projects,.project-cards) img[src$="fin-3.webp"] { object-fit:contain; background:#f7f7f7; }
 .home-body #projects { padding-bottom:0 }
 .home-logos { display:grid; grid-template-columns:repeat(6,1fr); gap:1.4rem; align-items:center; margin:1.6rem 0 }
 .home-logos img { width:100%; height:4rem; object-fit:contain; filter:brightness(0) invert(1) }
@@ -667,8 +684,8 @@
   .vehicle-gallery > div { grid-template-columns:1fr; gap:1.25rem; margin-bottom:2rem; }
 }
 
-.payload-page .vehicle-hero figure { margin:0; display:block; position:relative; }
-.payload-page .vehicle-hero figcaption { position:absolute; bottom:.75rem; right:.75rem; padding:.2rem .55rem; background:#10121ae6; color:white; font-size:.7rem; font-style:normal; border-radius:.3rem; margin:0; }
+:is(.payload-page,.electrical-page) .vehicle-hero figure { margin:0; display:block; position:relative; }
+:is(.payload-page,.electrical-page) .vehicle-hero figcaption { position:absolute; bottom:.75rem; right:.75rem; padding:.2rem .55rem; background:#10121ae6; color:white; font-size:.7rem; font-style:normal; border-radius:.3rem; margin:0; }
 .payload-current { margin-top:2.5rem; }
 .payload-current > p { max-width:70ch; }
 .payload-current .vehicle-current { margin-top:1.6rem; }
@@ -895,3 +912,31 @@
  .member-jumps { justify-content:space-between; gap:.2rem; }
  .member-jumps a { font-size:.69rem; }
 }
+
+.md-typeset:has(> .guide-top) { max-width:44rem; margin-inline:auto; min-width:0; }
+.guide-top { display:flex; flex-wrap:wrap; gap:.45rem; justify-content:space-between; font-size:.8rem; font-weight:600; margin-bottom:1.1rem; }
+.md-typeset .guide-top ~ h1 { font-size:clamp(1.85rem,5vw,2.6rem); color:white; font-weight:700; letter-spacing:-.035em; line-height:1.12; margin-bottom:1rem; }
+.md-typeset .guide-top ~ h2 { font-weight:600; font-size:1.38rem; padding-top:1.4rem; border-top:1px solid #ffffff30; margin-top:1.9rem; }
+.md-typeset:has(> .guide-top) :is(.tabbed-set,pre code) { background:#11131b; border-radius:.6rem; }
+.md-typeset:has(> .guide-top) .tabbed-block { padding:0 .85rem .25rem; }
+.md-typeset:has(> .guide-top) .tabbed-block pre code { background:#212330; }
+.md-typeset:has(> .guide-top) pre code { padding:1rem 2.3rem 1rem .9rem; white-space:pre-wrap; overflow-wrap:anywhere; }
+.md-typeset:has(> .guide-top) .md-clipboard { color:var(--md-accent-fg-color); }
+.md-typeset:has(> .guide-top) :is(.md-typeset__table,table:not([class])) { width:100%; }
+@media(max-width:600px) {
+ .md-typeset:has(> .guide-top) .tabbed-labels > label { padding:.8rem .6rem; font-size:.75rem; }
+ .md-typeset:has(> .guide-top) .tabbed-block { padding-inline:.55rem; }
+ .md-typeset:has(> .guide-top) :is(td,th) { padding:.55rem; min-width:0; overflow-wrap:anywhere; }
+ .md-typeset:has(> .guide-top) table:not([class]) { table-layout:fixed; }
+ .md-typeset:has(> .guide-top) pre code { font-size:.71rem; }
+}
+@media(max-width:950px) {
+ .md-typeset:has(> .guide-top) { margin-inline:.8rem; }
+ .md-typeset:has(> .guide-top) :is(.highlight,.tabbed-labels,.md-typeset__scrollwrap) { margin-inline:0; }
+ .md-typeset:has(> .guide-top) .tabbed-labels { padding-inline:0; width:100%; }
+ .md-typeset:has(> .guide-top) .tabbed-labels > label { padding-inline:0; flex:1; text-align:center; min-width:0; }
+ .md-typeset:has(> .guide-top) .tabbed-labels > label a { padding-inline:.2rem; }
+ .md-typeset:has(> .guide-top) .md-typeset__table { padding-inline:0; }
+ .guide-top { font-size:.73rem; }
+}
+main article#main-content { scroll-margin-top:4rem; }

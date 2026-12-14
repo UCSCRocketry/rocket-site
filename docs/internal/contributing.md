@@ -1,76 +1,150 @@
-# Contributing to This Site
+---
+description: Set up a local preview of the UCSC Rocket Team website, test your changes and open a pull request.
+title: Contributing
+hide:
+  - navigation
+  - footer
+---
 
-## Clone repo
+<div class="guide-top"><a href="../">← Member Resources</a><a href="https://github.com/UCSCRocketry/rocket-site">View on GitHub ↗</a></div>
+
+# Contributing to the site
+
+Want to update a project page or add a team photo? This guide walks through a change to the Vehicle page. You can follow the same steps for any page.
+
+## 1. Get the code { #clone-repo }
+
+Install [Git](https://git-scm.com/downloads) and [Python 3.13](https://www.python.org/downloads/). The team pins the Python version in [`.python-version`](https://github.com/UCSCRocketry/rocket-site/blob/main/.python-version).
+
+If you have write access, run these commands in a terminal. Otherwise, [fork the repository](https://github.com/UCSCRocketry/rocket-site/fork) first and use your fork’s HTTPS clone URL in the first line.
 
 ```bash
 git clone https://github.com/UCSCRocketry/rocket-site.git
-cd rocket-site/
+cd rocket-site
+git switch -c update-vehicle-page
 ```
 
-## Create virtual environment
+Already have a checkout? Start from an up-to-date `main` and create a new branch for each change. Pick a short name that describes your edit.
+
+## 2. Set up Python { #create-virtual-environment }
+
+Choose your platform. Run the commands from the repository root. MkDocs uses Cairo to generate social preview images.
+
+=== "macOS"
+
+    Install [Homebrew](https://brew.sh/) if needed.
+
+    ```bash
+    brew install cairo
+    python3.13 -m venv venv
+    source venv/bin/activate
+    ```
+
+=== "Ubuntu"
+
+    Check that `python3.13` and its `venv` module are installed. Install Cairo with the same package GitHub Actions uses.
+
+    ```bash
+    sudo apt-get update
+    sudo apt-get install -y libcairo2
+    python3.13 -m venv venv
+    source venv/bin/activate
+    ```
+
+=== "Windows"
+
+    For PowerShell, use the Python launcher and a [Cairo installation](https://www.cairographics.org/download/) available to Python.
+
+    ```powershell
+    py -3.13 -m venv venv
+    .\venv\Scripts\Activate.ps1
+    ```
+
+    If you use Ubuntu through WSL, follow the Ubuntu tab inside your Linux terminal instead.
+
+**Install the pinned packages** in your active environment. The binary-only flag matches the clean install in GitHub Actions.
 
 ```bash
-python3.13 -m venv venv
+python -m pip install --only-binary=:all: -r requirements.txt
 ```
 
-## Activate virtual environment
+When you reopen the terminal, run the activation command again. Reinstall packages if `requirements.txt` changes.
 
-On Windows (PowerShell)
-
-```powershell
-.\venv\Scripts\Activate.ps1
-```
-
-On Linux and Mac
+## 3. Preview your changes { #run-local-preview }
 
 ```bash
-source venv/bin/activate
+python -m mkdocs serve
 ```
 
-## Install dependencies
+Open `http://127.0.0.1:8000/` or the address printed in your terminal. The first build downloads fonts, so you’ll need an internet connection. Leave the server running while you edit. Save a file to refresh the preview.
 
-Install Cairo for social cards with `brew install cairo` on macOS or
-`sudo apt install libcairo2` on Ubuntu. If macOS cannot find Cairo, run
-`export DYLD_FALLBACK_LIBRARY_PATH="$(brew --prefix cairo)/lib:${DYLD_FALLBACK_LIBRARY_PATH:-/usr/local/lib:/usr/lib}"`
-in the preview terminal.
+### Where to edit
+
+| Updating | File or folder |
+| --- | --- |
+| Homepage | `docs/index.md` |
+| Vehicle page | `docs/projects/vehicle.md` |
+| Other projects | `docs/projects/` |
+| Leadership and alumni profiles | `docs/leadership/leads.yml` |
+| Team portraits | `docs/assets/team/` |
+| Photos and video | `docs/assets/` |
+| Shared styles | `docs/stylesheets/extra.css` |
+| Navigation | `mkdocs.yml` |
+
+For the example, edit `docs/projects/vehicle.md` and open **Projects → Vehicle**. Check your links and images at desktop and phone widths. MkDocs regenerates `site/` on each build, so keep your edits in the source files.
+
+## 4. Run the checks
+
+Stop the preview with **Ctrl+C**. Run both checks from the project root.
 
 ```bash
-pip install -r requirements.txt
+python -m pip check
+python -m mkdocs build --strict
 ```
 
-## Run local preview
+The first checks installed dependencies. The second builds the site and treats warnings as errors. Resolve any failures before pushing.
+
+## 5. Commit and push { #add-and-commit-changes }
+
+Stage only the files you changed. Include any new images your page references. Review the staged diff before committing.
 
 ```bash
-mkdocs serve
+git status --short
+git add docs/projects/vehicle.md
+git diff --cached
 ```
 
-## Create branch
-
 ```bash
-git checkout -b <my_feature>
-```
-
-## Add and commit changes
-
-```bash
-git add docs/
-git commit -m "Did stuff"
-```
-
-Commit with descriptive message
-
-## Push
-
-```bash
+git commit -m "Update the Vehicle team overview"
 git push -u origin HEAD
 ```
 
-Always preview site before pushing. Do not push directly to main.
+## 6. Open a pull request { #create-pr }
 
-Run `python -m pip check` and `mkdocs build --strict` before opening a PR.
-Use Python 3.13 as pinned in `.python-version`.
+[Open a pull request](https://github.com/UCSCRocketry/rocket-site/compare) into `UCSCRocketry/rocket-site` on `main`. Choose your branch as the source. For a fork, choose **compare across forks**. Explain what changed, list the checks you ran and include desktop and mobile screenshots for visual changes.
 
-## Create PR
+Before merging, get one approving review and a passing **Site build** check. The [CI workflow](https://github.com/UCSCRocketry/rocket-site/blob/main/.github/workflows/ci.yml) runs on pull requests, merge groups and pushes to `main`.
 
-This happens on Github. Site maintainer must approve PRs, and the `Site build`
-check must pass before merging.
+After the merge, the push to `main` triggers a fresh build. Once it passes, the deploy job publishes that build’s `site` artifact to GitHub Pages. [Follow the deployment in Actions](https://github.com/UCSCRocketry/rocket-site/actions/workflows/ci.yml).
+
+## Troubleshooting
+
+**Cairo won’t load on macOS**
+
+If you installed Cairo with Homebrew and see a library error, run this in the same terminal, then retry the preview or build.
+
+```bash
+export DYLD_FALLBACK_LIBRARY_PATH="$(brew --prefix cairo)/lib:${DYLD_FALLBACK_LIBRARY_PATH:-/usr/local/lib:/usr/lib}"
+```
+
+**MkDocs is missing or pip can’t find a matching wheel**
+
+Check `python --version` and `python -m pip --version`. You should see Python 3.13 and a path inside your virtual environment. If you created the environment with another Python version, create a fresh one with 3.13 and repeat the install.
+
+**Port 8000 is busy**
+
+```bash
+python -m mkdocs serve -a 127.0.0.1:8001
+```
+
+**Need help?** Share the command and error in [#website](https://rocketslug.slack.com/archives/C7D18QRMY). Remove credentials and personal details before posting.

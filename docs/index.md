@@ -34,7 +34,7 @@ hide:
 <div class="home-projects">
 <a href="projects/vehicle/"><img loading="lazy" src="assets/home/far-launch2026.webp" alt="">Vehicle →</a>
 <a href="projects/payload/"><img loading="lazy" src="assets/home/payload.webp" alt="">Payload →</a>
-<a href="projects/avionics/"><img loading="lazy" src="assets/projects/blaze-nt.webp" alt="">Avionics →</a>
+<a href="projects/avionics/"><img loading="lazy" src="assets/avionics/blaze-nt.webp" alt="">Avionics →</a>
 <a href="projects/simulations/"><img loading="lazy" src="assets/simulations/fin-3.webp" alt="">Simulations →</a>
 </div>
 <a href="projects/">Explore all projects →</a>
@@ -50,7 +50,7 @@ hide:
 <h2>Join the team</h2>
 <p>All UCSC students are welcome, whatever your major or experience level.</p>
 <ol>
-<li><a href="https://rocketslug.slack.com/">Join our Slack</a> and check #announcements for upcoming meetings.</li>
+<li><a href="https://rocketslug.slack.com/signup">Join our Slack</a> and check <a href="https://rocketslug.slack.com/archives/C7C700L1Z">#announcements</a> for upcoming meetings.</li>
 <li>Complete <a href="https://canvas.ucsc.edu/enroll/BY6H77">Slugworks training</a> through the Club Hub module and the required walkthrough before visiting our workspace. Renew your access each academic year.</li>
 <li>Pick a meeting on the <a href="internal/#calendar">team calendar</a> and introduce yourself to a subteam lead. They’ll help you get started with onboarding workshops.</li>
 </ol>
@@ -69,10 +69,10 @@ hide:
     <img loading="lazy" src="assets/sponsors/11thhour.webp" alt="11th Hour Coffee">
   </a>
     <a href="https://sendcutsend.com/" target="_blank" rel="noopener">
-    <img loading="lazy" src="assets/sponsors/sendcutsend.webp" alt="Send Cut Send">
+    <img loading="lazy" src="assets/sponsors/sendcutsend.webp" alt="SendCutSend">
   </a>
     <a href="https://www.onshape.com/en/" target="_blank" rel="noopener">
-    <img loading="lazy" src="assets/sponsors/onshape.webp" alt="OnShape">
+    <img loading="lazy" src="assets/sponsors/onshape.webp" alt="Onshape">
   </a>
     <a href="https://www.3ds.com/" target="_blank" rel="noopener">
     <img loading="lazy" src="assets/sponsors/dassault.webp" alt="Dassault Systèmes">

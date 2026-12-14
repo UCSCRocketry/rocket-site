@@ -1,10 +1,13 @@
-// Material also emits this event after instant navigation.
-document$.subscribe(() => {
+// MkDocs Material also emits document$ after instant navigation.
+const compactCalendar = matchMedia("(max-width: 768px)");
+
+function updateCalendar() {
   const frame = document.querySelector("iframe[data-calendar]");
-  if (!frame || frame.hasAttribute("src")) return;
+  if (!frame) return;
   const url = new URL(frame.dataset.calendar);
-  if (matchMedia("(max-width: 768px)").matches) {
-    url.searchParams.set("mode", "AGENDA");
-  }
-  frame.src = url.href;
-});
+  if (compactCalendar.matches) url.searchParams.set("mode", "AGENDA");
+  if (frame.src !== url.href) frame.src = url.href;
+}
+
+document$.subscribe(updateCalendar);
+compactCalendar.addEventListener("change", updateCalendar);

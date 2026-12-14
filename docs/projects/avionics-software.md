@@ -1,4 +1,5 @@
 ---
+description: Explore flight software and watch the Ground Control interface display sample data.
 title: Avionics Software
 hide:
   - navigation

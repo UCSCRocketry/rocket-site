@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=https://squidfunk.github.io/mkdocs-material/schema.json
 
-site_name: Rocket Team
+site_name: UCSC Rocket Team
 site_url: https://ucscrocketry.org/
 site_author: Julia Barbera
 site_description: >-
-  The UCSC Rocket Team is the leading aerospace organization for the University of California, Santa Cruz. We design and build high-powered rockets.
+  Meet the students at UC Santa Cruz who design, build and launch high-powered rockets for the International Rocket Engineering Competition.
 # repo_name: UCSCRocketry/rocket-site
 # repo_url: https://github.com/UCSCRocketry/rocket-site
 
@@ -87,7 +87,7 @@ extra:
       link: https://www.linkedin.com/school/ucscrocketteam/
       name: UCSC Rocketry on LinkedIn
     - icon: fontawesome/brands/slack
-      link: https://rocketslug.slack.com/
+      link: https://rocketslug.slack.com/signup
       name: Join our Slack!
   tagline: FROM SEA TO SPACE, YOU'LL FIND SLUGS EVERYWHERE
 
@@ -115,8 +115,10 @@ extra_css:
 
 extra_javascript:
   - assets/js/calendar.js
+  - assets/js/skip.js
 
 markdown_extensions:
+  - pymdownx.superfences
   - pymdownx.tabbed:
       alternate_style: true
   - attr_list

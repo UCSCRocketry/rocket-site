@@ -1,4 +1,5 @@
 ---
+description: Meet Polyphemus, our current camera experiment, and look back at three seasons of student payloads.
 title: Payload
 hide:
   - navigation

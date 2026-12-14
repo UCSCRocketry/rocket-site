@@ -1,4 +1,5 @@
 ---
+description: Meet the Vehicle team, see photos from our first IREC and learn how to join the team building Chroma.
 title: Vehicle
 hide:
   - navigation

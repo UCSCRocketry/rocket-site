@@ -1,4 +1,5 @@
 ---
+description: Browse former Rocket Team leaders and submit an update to your alumni profile.
 title: Alumni
 hide:
   - navigation

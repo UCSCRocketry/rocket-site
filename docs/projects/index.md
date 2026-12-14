@@ -1,4 +1,5 @@
 ---
+description: Explore Chroma, our 2027 IREC entry, and meet the competition and research teams at UC Santa Cruz.
 title: Projects
 hide:
   - navigation
@@ -28,7 +29,7 @@ hide:
 <span>Can a camera hold a steady view as the rocket moves? That’s the question behind Polyphemus, this year’s camera stabilization experiment.</span>
 </a>
 <a href="avionics/">
-<img loading="lazy" src="../assets/projects/blaze-nt.webp" alt="Blaze-NT, an earlier flight computer">
+<img loading="lazy" src="../assets/avionics/blaze-nt.webp" alt="Blaze-NT, an earlier flight computer">
 <strong>Avionics →</strong>
 <span>The team develops BlazeLink, our new flight computer, along with the software that records flight data and displays it for the crew on the ground.</span>
 </a>

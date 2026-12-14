@@ -1,4 +1,5 @@
 ---
+description: Compare three vibration patterns from a student fin study and explore past simulation projects.
 title: Simulations
 hide:
   - navigation
@@ -59,7 +60,7 @@ hide:
 <section class="vehicle-join" id="get-involved">
 <div>
 <h2>Join Simulations</h2>
-<p>Interested in coding, 3D models or working with data? Join the <a href="https://rocketslug.slack.com/">team Slack</a> and ask about the onboarding exercises in <a href="https://rocketslug.slack.com/archives/C066CC26FQR">#simulation</a>.</p>
+<p>Interested in coding, 3D models or working with data? Join the <a href="https://rocketslug.slack.com/signup">team Slack</a> and ask about the onboarding exercises in <a href="https://rocketslug.slack.com/archives/C066CC26FQR">#simulation</a>.</p>
 <p>Complete your <a href="../../#join">Slugworks training and walkthrough</a> before your first shop meeting.</p>
 </div>
 <a class="vehicle-calendar" href="../../internal/#calendar">Meeting calendar →</a>

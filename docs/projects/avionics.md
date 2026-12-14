@@ -1,4 +1,5 @@
 ---
+description: Explore the electronics and software behind Chroma, including BlazeLink and our past hardware projects.
 title: Avionics
 hide:
   - navigation
@@ -26,7 +27,7 @@ hide:
 <div>
 <h3>Electrical</h3>
 <p>Students design circuit boards and work on sensing, power and radio communications. New members get to know KiCad, the software we use to turn circuit drawings into board layouts.</p>
-<a href="../avionics-electrical/">Explore past hardware →</a>
+<a href="../avionics-electrical/">Explore electrical →</a>
 </div>
 <div>
 <h3>Software</h3>
@@ -64,7 +65,7 @@ hide:
 <section class="vehicle-join" id="get-involved">
 <div>
 <h2>Join Avionics</h2>
-<p>Join the <a href="https://rocketslug.slack.com/">team Slack</a> and introduce yourself in <a href="https://rocketslug.slack.com/archives/C090GNZ20LS">#meowvionics-general</a>. Tell us what you’d like to try, from designing your first board to building a dashboard.</p>
+<p>Join the <a href="https://rocketslug.slack.com/signup">team Slack</a> and introduce yourself in <a href="https://rocketslug.slack.com/archives/C090GNZ20LS">#meowvionics-general</a>. Tell us what you’d like to try, from designing your first board to building a dashboard.</p>
 <p>Complete your <a href="../../#join">Slugworks training and walkthrough</a> before visiting the shop.</p>
 </div>
 <a class="vehicle-calendar" href="../../internal/#calendar">Meeting calendar →</a>

@@ -1,4 +1,5 @@
 ---
+description: Find the team calendar, Slack channels, Notion pages, shared files and Slugworks training.
 title: Member Resources
 hide:
   - navigation

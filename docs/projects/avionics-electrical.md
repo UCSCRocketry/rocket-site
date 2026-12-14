@@ -1,4 +1,5 @@
 ---
+description: Browse the Blaze project timeline and the student-designed boards in our electrical archive.
 title: Avionics Electrical
 hide:
   - navigation
@@ -6,7 +7,7 @@ hide:
   - footer
 ---
 
-<div class="vehicle-page payload-page electrical-page">
+<div class="vehicle-page electrical-page">
 <a class="vehicle-back" href="../avionics/">← Avionics</a>
 <section class="vehicle-hero">
 <div>

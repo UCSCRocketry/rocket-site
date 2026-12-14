@@ -1,4 +1,5 @@
 ---
+description: Meet the 2026–27 UCSC Rocket Team leads and subleads.
 title: Leadership
 hide:
   - navigation
