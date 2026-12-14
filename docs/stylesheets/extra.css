@@ -842,3 +842,56 @@
 }
 .alumni-page img.roster-merrick,.alumni-page img.roster-dayton { object-position:50% 56%; }
 .alumni-page img.roster-marcus { object-position:50% 0; }
+
+.members { max-width:55rem; margin:1.6rem auto 3rem; }
+.members header h1 { font-size:clamp(2rem,5vw,3.1rem); line-height:1.05; color:white; letter-spacing:-.04em; font-weight:700; margin:0; }
+.members p { font-size:.86rem; line-height:1.55; margin:.6rem 0 0; color:#d2d2df; }
+.members a { font-weight:600; }
+.member-links { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.8rem; margin:1.35rem 0 .4rem; }
+.member-links a { background:#12141d; border:1px solid #ffffff17; border-radius:.65rem; padding:1rem; display:flex; flex-direction:column; gap:.2rem; }
+.member-links a:hover { border-color:var(--md-accent-fg-color); }
+.member-links svg { margin-bottom:.45rem; }
+.member-links strong { font-size:1.05rem; color:white; }
+.member-links span { color:#c5c6d1; font-size:.78rem; font-weight:400; }
+.member-jumps { display:flex; gap:0 1.2rem; flex-wrap:wrap; }
+.member-jumps a,.member-heading a,.member-groups a,.members .calendar-link { display:inline-flex; align-items:center; min-height:44px; font-size:.79rem; }
+.member-main { display:grid; grid-template-columns:minmax(0,1.9fr) minmax(0,1fr); gap:2rem; padding:1.6rem 0; margin-top:.75rem; border-top:1px solid #ffffff30; }
+.members section { scroll-margin-top:4rem; min-width:0; }
+.members h2 { margin:0; font-size:clamp(1.3rem,2.6vw,1.6rem); font-weight:600; line-height:1.3; letter-spacing:-.025em; }
+.member-heading { display:flex; align-items:center; justify-content:space-between; gap:0 .8rem; flex-wrap:wrap; }
+.members iframe { width:100%; border:none; display:block; background:#fff; margin:1rem 0 .2rem; border-radius:.65rem; }
+.member-groups { margin-top:1rem; }
+.member-groups > div { display:flex; justify-content:space-between; align-items:center; gap:.4rem; padding:.42rem 0; border-top:1px solid #ffffff24; }
+.member-groups a:first-child { flex-direction:column; align-items:flex-start; justify-content:center; overflow-wrap:anywhere; min-width:0; }
+.member-groups a + a { flex:none; }
+.member-groups strong { color:white; font-size:.88rem; }
+.member-groups span { font-weight:400; }
+.members #onboarding { background:#12141d; border-radius:.8rem; padding:clamp(1rem,3vw,1.7rem); }
+.members #onboarding > div { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+.members #onboarding h3 { font-size:1rem; margin:1rem 0 0; }
+.member-contribute { margin:2rem 0; }
+.member-contribute a + a { margin-left:1rem; }
+@media(max-width:960px) {
+ .member-main { grid-template-columns:1fr; }
+ .member-groups { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:1.5rem; }
+}
+@media(max-width:768px) {
+ .members { margin-top:.8rem; }
+ .member-links { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem; margin-top:1rem; }
+ .member-links a { padding:.7rem; }
+ .member-links svg { margin-bottom:.12rem; width:22px; height:22px; }
+ .member-links strong { font-size:.91rem; }
+ .member-jumps { gap:0 .75rem; }
+ .member-jumps a { font-size:.74rem; }
+ .members iframe { height:430px; }
+ .member-main { padding-top:1rem; margin-top:.3rem; }
+ .members #onboarding > div,.member-groups { grid-template-columns:1fr; gap:0; }
+}
+@media(max-width:400px) {
+ .members header h1 { font-size:8.6vw; }
+ .member-links a { padding:.6rem; }
+ .member-links strong { font-size:.83rem; }
+ .member-links span { font-size:.73rem; }
+ .member-jumps { justify-content:space-between; gap:.2rem; }
+ .member-jumps a { font-size:.69rem; }
+}
