@@ -1,13 +1,26 @@
-/* Default */
-@import url("https://fonts.cdnfonts.com/s/16225/Aileron-Regular.woff")
-  format("woff");
-@import url("https://fonts.cdnfonts.com/s/16225/Aileron-SemiBold.woff")
-  format("woff");
-@import url("https://fonts.cdnfonts.com/s/16225/Aileron-Bold.woff")
-  format("woff");
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fonts.cdnfonts.com/s/16225/Aileron-Regular.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fonts.cdnfonts.com/s/16225/Aileron-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aileron";
+  src: url("https://fonts.cdnfonts.com/s/16225/Aileron-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
 
 :root {
-  --md-text-font: "Aileron", sans-serif;
+  --md-text-font: "Aileron";
 
   /* Primary */
   --md-primary-fg-color: #e5e5e5;
@@ -99,7 +112,7 @@
   position: absolute;
   top: 0;
   left: 0;
-  min-height: calc(100dvh - var(--md-header-height, 4rem));
+  height: 100%;
   width: 100%;
   background-image: url("../assets/home/hero2026.webp");
   background-size: cover;
@@ -116,14 +129,33 @@
 
 /* Hero text content */
 .hero-content {
-  width: 50%;
+  width: min(100%, max(50%, 30rem));
   position: relative;
   z-index: 2;
-  padding-top: calc(var(--md-header-height, 24rem));
+  padding-block: 3rem;
   padding-left: 10%;
   text-align: left;
   color: #fff;
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.hero-content h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  color: #fff;
+  margin: 0;
+}
+
+.hero-content .typing::after {
+  content: "";
+  border-right: 0.06em solid currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-container .scroll-down span {
+    animation: none;
+  }
 }
 
 @media (max-width: 768px) {
@@ -135,38 +167,12 @@
 
   .hero-content {
     width: 100%;
-    padding: 2rem 1rem;
-  }
-  .hero-image {
-    min-height: calc(100dvh - var(--md-header-height, 2rem));
+    padding: 2rem 1rem 3rem;
   }
 
   .hero-content h1 {
-    font-size: 2rem;
+    font-size: clamp(1.5rem, 11vw, 3rem);
   }
-
-  .hero-content p {
-    font-size: 1rem;
-  }
-
-  .scroll-down {
-    bottom: 10px;
-  }
-}
-
-.hero-content h1 {
-  font-size: 3rem;
-  color: #fff;
-  margin-bottom: 0.5rem;
-}
-
-.hero-content p {
-  font-size: 1.5rem;
-  margin-bottom: 1.5rem;
-}
-
-.hero-content .md-button {
-  margin: 0 0.5rem;
 }
 
 /* --- Scroll Down Arrow --- */
@@ -234,7 +240,8 @@
     flex-direction: column;
   }
 
-  .responsive-container .responsive-image {
+  .responsive-container .responsive-image,
+  .responsive-container .responsive-text {
     flex: 1 1 auto;
   }
 }
@@ -274,36 +281,6 @@
   transform: scale(1.05);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
   filter: none;
-}
-
-/* KiCanvas Viewer Styling */
-.kicanvas-container {
-  margin: 2rem 0;
-  border-radius: 15px;
-  overflow: hidden;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-  background: #0a0a0a;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.kicanvas-container kicanvas-embed {
-  display: block;
-  width: 100%;
-  height: 600px;
-  border-radius: 15px;
-  overflow: hidden;
-}
-
-@media (max-width: 768px) {
-  .kicanvas-container kicanvas-embed {
-    height: 400px;
-  }
-}
-
-@media (max-width: 480px) {
-  .kicanvas-container kicanvas-embed {
-    height: 300px;
-  }
 }
 
 /* Section styling for better spacing */

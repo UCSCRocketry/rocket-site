@@ -6,9 +6,7 @@ hide:
   - footer
 ---
 
-# 
-
-<div class="responsive-container">
+<div class="responsive-container" id="team">
 
 <div class="responsive-text">
     <h2>WE ARE UCSC'S PREMIER AEROSPACE ORGANIZATION</h2>
@@ -36,14 +34,14 @@ hide:
       <source src="assets/home/far-launch.mp4" type="video/mp4">
       Your browser does not support the video tag.
     </video> -->
-    <img src="assets/home/far-launch2026.webp" alt="2026 Full Scale Rocket at FAR">
+    <img src="assets/home/far-launch2026.webp" width="600" height="886" loading="lazy" decoding="async" alt="2026 Full Scale Rocket at FAR">
 </div>
 
 </div>
 
 <div class="responsive-container">
   <div class="responsive-image">
-    <img src="assets/home/payload.webp" alt="2023 Payload Project">
+    <img src="assets/home/payload.webp" width="1200" height="800" loading="lazy" decoding="async" alt="2023 Payload Project">
   </div>
   <div class="responsive-text">
     <h2>PUSHING LIMITS</h2>
@@ -75,7 +73,7 @@ hide:
 </div>
   <div class="responsive-image">
     <img
-      src="assets/home/outreach.webp"
+      src="assets/home/outreach.webp" width="1200" height="800" loading="lazy" decoding="async"
       alt="Outreach team at 11th hour coffee"
     >
   </div>

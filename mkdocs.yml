@@ -112,7 +112,7 @@ extra_css:
   - stylesheets/extra.css
 
 extra_javascript:
-  - assets/js/kicanvas.js
+  - assets/js/calendar.js
 
 markdown_extensions:
   - pymdownx.tabbed:

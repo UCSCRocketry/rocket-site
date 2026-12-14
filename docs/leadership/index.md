@@ -5,7 +5,7 @@
 {% for lead in leads.executive %}
 
 <div class="lead-card">
-  <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}">
+  <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}" {{ portrait_size(lead.id) }} loading="lazy" decoding="async">
   <div class="lead-info">
     <h3>{{ lead.name }}</h3>
     <p class="position">{{ lead.position }}</p>
@@ -130,7 +130,7 @@
 {% for lead in leads.operation %}
 
 <div class="lead-card">
-  <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}">
+  <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}" {{ portrait_size(lead.id) }} loading="lazy" decoding="async">
   <div class="lead-info">
     <h3>{{ lead.name }}</h3>
     <p class="position">{{ lead.position }}</p>
@@ -258,7 +258,7 @@
 
 <div>
 <div class="lead-card">
-  <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}">
+  <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}" {{ portrait_size(lead.id) }} loading="lazy" decoding="async">
   <div class="lead-info">
     <h3>{{ lead.name }}</h3>
     <p class="position">{{ lead.position }}</p>
@@ -379,7 +379,7 @@
     <div class="sublead">
       {% for lead in lead.avionics %}
       <div class="sub-lead-card">
-        <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}">
+        <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}" {{ portrait_size(lead.id) }} loading="lazy" decoding="async">
         <div class="lead-info">
           <h3>{{ lead.name }}</h3>
           <p class="position">{{ lead.position }}</p>
@@ -394,7 +394,7 @@
     <div class="sublead">
       {% for lead in lead.payload %}
       <div class="sub-lead-card">
-        <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}">
+        <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}" {{ portrait_size(lead.id) }} loading="lazy" decoding="async">
         <div class="lead-info">
           <h3>{{ lead.name }}</h3>
           <p class="position">{{ lead.position }}</p>
@@ -414,7 +414,7 @@
 {% for lead in leads.rnd %}
 
 <div class="lead-card">
-  <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}">
+  <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}" {{ portrait_size(lead.id) }} loading="lazy" decoding="async">
   <div class="lead-info">
     <h3>{{ lead.name }}</h3>
     <p class="position">{{ lead.position }}</p>
@@ -535,7 +535,7 @@
   <div class="sublead">
     {% for lead in lead.tvc %}
     <div class="sub-lead-card">
-      <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}">
+      <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}" {{ portrait_size(lead.id) }} loading="lazy" decoding="async">
       <div class="lead-info">
         <h3>{{ lead.name }}</h3>
         <p class="position">{{ lead.position }}</p>
@@ -553,7 +553,7 @@
 {% for lead in leads.cert%}
 
 <div class="lead-card">
-  <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}">
+  <img src="../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}" {{ portrait_size(lead.id) }} loading="lazy" decoding="async">
   <div class="lead-info">
     <h3>{{ lead.name }}</h3>
     <p class="position">{{ lead.position }}</p>

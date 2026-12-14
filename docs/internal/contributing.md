@@ -15,10 +15,10 @@ python3.13 -m venv venv
 
 ## Activate virtual environment
 
-On Windows
+On Windows (PowerShell)
 
-```ps
-myenv\Scripts\activate.bat
+```powershell
+.\venv\Scripts\Activate.ps1
 ```
 
 On Linux and Mac
@@ -28,6 +28,11 @@ source venv/bin/activate
 ```
 
 ## Install dependencies
+
+Install Cairo for social cards with `brew install cairo` on macOS or
+`sudo apt install libcairo2` on Ubuntu. If macOS cannot find Cairo, run
+`export DYLD_FALLBACK_LIBRARY_PATH="$(brew --prefix cairo)/lib:${DYLD_FALLBACK_LIBRARY_PATH:-/usr/local/lib:/usr/lib}"`
+in the preview terminal.
 
 ```bash
 pip install -r requirements.txt
@@ -57,14 +62,13 @@ Commit with descriptive message
 ## Push
 
 ```bash
-git push
+git push -u origin HEAD
 ```
 
 Always preview site before pushing. Do not push directly to main.
 
 Run `python -m pip check` and `mkdocs build --strict` before opening a PR.
-Use Python 3.13 as pinned in `.python-version`, and install the Cairo system
-library for social card generation (`libcairo2` on Ubuntu or `cairo` on macOS).
+Use Python 3.13 as pinned in `.python-version`.
 
 ## Create PR
 

@@ -7,7 +7,7 @@ hide:
 
 ## Internal resources for members and leads.
 
-### [Contribution Guide](contributing)
+### [Contribution Guide](contributing.md)
 
 If you'd like to help improve our website, start here!
 The guide walks you through the process of making changes and contributing, step by step.
@@ -27,4 +27,6 @@ We use it to document projects, write meeting notes, and keep resources in one c
 Wondering what's coming up next?
 Our Google Calendar keeps track of meetings, deadlines, and events so you'll always know what's happening.
 
-<iframe src="https://calendar.google.com/calendar/embed?src=3146toisnfhjbq2csupr8e6rjo%40group.calendar.google.com&ctz=America%2FLos_Angeles" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+<iframe title="UCSC Rocket Team calendar" data-calendar="https://calendar.google.com/calendar/embed?src=3146toisnfhjbq2csupr8e6rjo%40group.calendar.google.com&amp;ctz=America%2FLos_Angeles" loading="lazy" style="border: 0; width: 100%" height="600"></iframe>
+
+<a href="https://calendar.google.com/calendar/embed?src=3146toisnfhjbq2csupr8e6rjo%40group.calendar.google.com&amp;ctz=America%2FLos_Angeles">Open in Google Calendar</a>

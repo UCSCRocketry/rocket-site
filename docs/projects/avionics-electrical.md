@@ -4,7 +4,7 @@ avionics_electrical:
   systems:
     - name: Blaze-NT Avionics System
       slug: blaze-nt-avionics-system
-      image: /assets/projects/blaze-nt.gif
+      image: /assets/projects/blaze-nt.webp
       description: Blaze-NT is UCSC Rocketry's next-generation flight computer, providing comprehensive flight data logging, sensor monitoring, and telemetry capabilities.
       specs:
         - label: Processor
@@ -18,7 +18,7 @@ avionics_electrical:
 
     - name: Blaze Radio
       slug: blaze-radio
-      image: /assets/projects/blaze-radio.gif
+      image: /assets/projects/blaze-radio.webp
       description: Blaze Radio is our custom-designed communication and telemetry system. Using the same form factor as the popular HopeRF RFM69HCW it serves as a drop in replacement with up to 20x the transmit power.
       specs:
         - label: RF Frequency
@@ -34,7 +34,7 @@ avionics_electrical:
 
     - name: Pebble GPS Locator
       slug: pebble
-      image: /assets/projects/pebble.gif
+      image: /assets/projects/pebble.webp
       description: The landing site of a high power rocket is up to the wind, which can carry rockets at high altitudes multiple miles away. In order to ease recovery of a flown rocket, the Pebbble GPS Locator relays the location of the rocket to a hand held reciever.
       specs:
         - label: Small Form Factor

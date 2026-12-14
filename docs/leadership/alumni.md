@@ -3,7 +3,7 @@
 {% for lead in leads.unc %}
 
 <div class="lead-card">
-  <img src="../../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}">
+  <img src="../../assets/team/{{ lead.id }}.webp" alt="{{ lead.name }}" {{ portrait_size(lead.id) }} loading="lazy" decoding="async">
   <div class="lead-info">
     <h3>{{ lead.name }}</h3>
     <p class="position">{{ lead.position }}</p>
