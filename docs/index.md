@@ -6,75 +6,76 @@ hide:
   - footer
 ---
 
-<div class="responsive-container" id="team">
-
-<div class="responsive-text">
-    <h2>WE ARE UCSC'S PREMIER AEROSPACE ORGANIZATION</h2>
-    <p>
-      Nested within the forests, the UCSC Rocket Team is the leading aerospace
-      organization at the University of California, Santa Cruz. We design and
-      build high-powered rockets that push bounds of performance while
-      performing research missions.
-    <br>
-    <br>
-      Rocket Team is home to a unique, hands-on experience where students of
-      any background or field of study can take on the biggest
-      problems facing the modern aerospace industry. Whether it be designing and 
-      manufacturing vehicle composites, developing payloads and robotics, or 
-      engineering avionics flight computers, our members have the opportunity
-      to turn ideas into reality through the process of design, testing, failure, 
-      and iterations. We understand that ingenuity can come from anywhere,
-      and take us everywhere, so we embrace curiosity and persevere to build 
-      our spirit and build tomorrow. 
-    </p>
+<div class="home-body">
+<section id="team" class="home-split">
+<div>
+<h2>UCSC Rocket Team</h2>
+<p>Since 2017, students at UC Santa Cruz have been designing, building and launching high-powered rockets. Each year we bring a new rocket to the International Rocket Engineering Competition (IREC).</p>
+<p>Our members work on everything from composite airframes and research payloads to the software that brings flight data back to the ground.</p>
+<a href="leadership/">Meet the team →</a>
 </div>
+<img src="assets/home/far-launch2026.webp" width="600" height="886" loading="lazy" alt="Our 2026 rocket lifting off at FAR">
+</section>
 
-<div class="responsive-image">
-    <!-- <video autoplay muted playsinline loop>
-      <source src="assets/home/far-launch.mp4" type="video/mp4">
-      Your browser does not support the video tag.
-    </video> -->
-    <img src="assets/home/far-launch2026.webp" width="600" height="886" loading="lazy" decoding="async" alt="2026 Full Scale Rocket at FAR">
+<section class="home-results">
+<small>Midland, Texas · June 2026</small>
+<h2>2026 IREC Division Champions</h2>
+<p>In our second year at IREC, we won the 10,000-foot Commercial Off-the-Shelf division. Our rocket flew 103 feet above the target and came back undamaged.</p>
+<div class="home-stats">
+<div><strong>1st</strong>of 80 in our division</div>
+<div><strong>4th</strong>overall</div>
+<div><strong>10,103 ft</strong>peak altitude</div>
 </div>
+<a href="https://www.esrarocket.org/news/results-of-the-19th-annual-international-rocket-engineering-competition">Official results ↗</a>
+</section>
 
+<section id="projects">
+<h2>Our projects</h2>
+<div class="home-projects">
+<a href="projects/vehicle/"><img loading="lazy" src="assets/home/far-launch2026.webp" alt="">Vehicle →</a>
+<a href="projects/payload/"><img loading="lazy" src="assets/home/payload.webp" alt="">Payload →</a>
+<a href="projects/avionics/"><img loading="lazy" src="assets/projects/blaze-nt.webp" alt="">Avionics →</a>
 </div>
+</section>
 
-<div class="responsive-container">
-  <div class="responsive-image">
-    <img src="assets/home/payload.webp" width="1200" height="800" loading="lazy" decoding="async" alt="2023 Payload Project">
-  </div>
-  <div class="responsive-text">
-    <h2>PUSHING LIMITS</h2>
-    <p>
-      "Settle" isn't in our vocabulary. "Good enough" isn't good enough for us.
-      The only competitor we have is ourselves, and we're dead set on winning.
-      With every new project we break boundries, pushing ourselves higher and
-      higher, soaring to new hights in search of something greater than
-      ourselves. Our members take this attitude with them wherever they go,
-      working tirelssly to advance the aerospace industry, and show the world
-      all a slug is capable of.
-    </p>
-  </div>
+<section class="home-split">
+<img src="assets/home/outreach.webp" width="1200" height="800" loading="lazy" alt="Team outreach at 11th Hour Coffee">
+<div><h2>Community outreach</h2>
+<p>We bring rocketry to Santa Cruz through workshops and public demonstrations. At events like our visit to 11th Hour Coffee, neighbors can see what we build and ask the students behind it how it works.</p></div>
+</section>
+
+<section id="join">
+<h2>Join the team</h2>
+<p>All UCSC students are welcome, whatever your major or experience level.</p>
+<ol>
+<li><a href="https://rocketslug.slack.com/">Join our Slack</a> and check #announcements for upcoming meetings.</li>
+<li>Complete <a href="https://canvas.ucsc.edu/enroll/BY6H77">Slugworks training</a> through the Club Hub module and the required walkthrough before visiting our workspace. Renew your access each academic year.</li>
+<li>Pick a meeting on the <a href="internal/#calendar">team calendar</a> and introduce yourself to a subteam lead. They’ll help you get started with onboarding workshops.</li>
+</ol>
+</section>
+
+<section>
+<h2>Our sponsors</h2>
+<div class="home-logos">
+  <a href="https://slugworks.engineering.ucsc.edu/" target="_blank" rel="noopener">
+    <img loading="lazy" src="assets/sponsors/slugworks.webp" alt="UCSC Slugworks">
+  </a>
+  <a href="https://engineering.ucsc.edu/" target="_blank" rel="noopener">
+    <img loading="lazy" src="assets/sponsors/baskin.webp" alt="UCSC Baskin Engineering">
+  </a>
+  <a href="https://www.11thhourcoffee.com/" target="_blank" rel="noopener">
+    <img loading="lazy" src="assets/sponsors/11thhour.webp" alt="11th Hour Coffee">
+  </a>
+    <a href="https://sendcutsend.com/" target="_blank" rel="noopener">
+    <img loading="lazy" src="assets/sponsors/sendcutsend.webp" alt="Send Cut Send">
+  </a>
+    <a href="https://www.onshape.com/en/" target="_blank" rel="noopener">
+    <img loading="lazy" src="assets/sponsors/onshape.webp" alt="OnShape">
+  </a>
+    <a href="https://www.3ds.com/" target="_blank" rel="noopener">
+    <img loading="lazy" src="assets/sponsors/dassault.webp" alt="Dassault Systèmes">
+  </a>
 </div>
-
-<div class="responsive-container">
-  <div class="responsive-text">
-    <h2>EMPOWERING OUR LOCAL COMMUNITY</h2>
-
-    <p>
-      Beyond engineering excellence, we’re dedicated to sharing our passion for
-      aerospace with our community. Through outreach events, workshops, and
-      demonstrations, we inspire future innovators and provide students of all
-      backgrounds with hands-on opportunities to explore STEM. By building
-      together, we strengthen not only our team, but the community that supports
-      us.
-    </p>
-
-</div>
-  <div class="responsive-image">
-    <img
-      src="assets/home/outreach.webp" width="1200" height="800" loading="lazy" decoding="async"
-      alt="Outreach team at 11th hour coffee"
-    >
-  </div>
+<a href="sponsors/">Meet our sponsors →</a>
+</section>
 </div>
