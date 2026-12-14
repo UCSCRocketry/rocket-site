@@ -14,7 +14,7 @@
     {% if lead.socials %}
     <div class="socials">
       {% if lead.socials.linkedin %}
-        <a href="{{ lead.socials.linkedin }}" target="_blank">
+        <a href="{{ lead.socials.linkedin | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on LinkedIn" title="LinkedIn">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="linkedin"
@@ -31,7 +31,7 @@
 
 
     {% if lead.socials.github %}
-      <a href="{{ lead.socials.github }}" target="_blank">
+      <a href="{{ lead.socials.github | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on GitHub" title="GitHub">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="github"
@@ -67,7 +67,7 @@
     {% endif %}
 
     {% if lead.socials.instagram %}
-      <a href="{{ lead.socials.instagram }}" target="_blank">
+      <a href="{{ lead.socials.instagram | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on Instagram" title="Instagram">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram"
@@ -128,7 +128,7 @@
     {% if lead.socials %}
     <div class="socials">
       {% if lead.socials.linkedin %}
-        <a href="{{ lead.socials.linkedin }}" target="_blank">
+        <a href="{{ lead.socials.linkedin | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on LinkedIn" title="LinkedIn">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="linkedin"
@@ -145,7 +145,7 @@
 
 
     {% if lead.socials.github %}
-      <a href="{{ lead.socials.github }}" target="_blank">
+      <a href="{{ lead.socials.github | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on GitHub" title="GitHub">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="github"
@@ -181,7 +181,7 @@
     {% endif %}
 
     {% if lead.socials.instagram %}
-      <a href="{{ lead.socials.instagram }}" target="_blank">
+      <a href="{{ lead.socials.instagram | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on Instagram" title="Instagram">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram"
@@ -245,7 +245,7 @@
     {% if lead.socials %}
     <div class="socials">
       {% if lead.socials.linkedin %}
-        <a href="{{ lead.socials.linkedin }}" target="_blank">
+        <a href="{{ lead.socials.linkedin | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on LinkedIn" title="LinkedIn">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="linkedin"
@@ -260,7 +260,7 @@
       </a>
     {% endif %}
     {% if lead.socials.github %}
-      <a href="{{ lead.socials.github }}" target="_blank">
+      <a href="{{ lead.socials.github | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on GitHub" title="GitHub">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="github"
@@ -296,7 +296,7 @@
     {% endif %}
 
     {% if lead.socials.instagram %}
-      <a href="{{ lead.socials.instagram }}" target="_blank">
+      <a href="{{ lead.socials.instagram | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on Instagram" title="Instagram">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram"
@@ -389,7 +389,7 @@
     {% if lead.socials %}
     <div class="socials">
       {% if lead.socials.linkedin %}
-        <a href="{{ lead.socials.linkedin }}" target="_blank" aria-label="{{ lead.name }} on Linked">
+        <a href="{{ lead.socials.linkedin | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on LinkedIn" title="LinkedIn">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="linkedin"
@@ -404,7 +404,7 @@
       </a>
     {% endif %}
     {% if lead.socials.github %}
-      <a href="{{ lead.socials.github }}" target="_blank">
+      <a href="{{ lead.socials.github | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on GitHub" title="GitHub">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="github"
@@ -440,7 +440,7 @@
     {% endif %}
 
     {% if lead.socials.instagram %}
-      <a href="{{ lead.socials.instagram }}" target="_blank">
+      <a href="{{ lead.socials.instagram | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on Instagram" title="Instagram">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram"
@@ -516,7 +516,7 @@
     {% if lead.socials %}
     <div class="socials">
       {% if lead.socials.linkedin %}
-        <a href="{{ lead.socials.linkedin }}" target="_blank" aria-label="{{ lead.name }} on Linked">
+        <a href="{{ lead.socials.linkedin | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on LinkedIn" title="LinkedIn">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="linkedin"
@@ -531,7 +531,7 @@
       </a>
     {% endif %}
     {% if lead.socials.github %}
-      <a href="{{ lead.socials.github }}" target="_blank">
+      <a href="{{ lead.socials.github | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on GitHub" title="GitHub">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="github"
@@ -567,7 +567,7 @@
     {% endif %}
 
     {% if lead.socials.instagram %}
-      <a href="{{ lead.socials.instagram }}" target="_blank">
+      <a href="{{ lead.socials.instagram | e }}" target="_blank" rel="noopener" aria-label="{{ lead.name | e }} on Instagram" title="Instagram">
 
 <span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
   <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram"

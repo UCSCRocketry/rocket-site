@@ -56,15 +56,35 @@
   --md-primary-fg-color--dark: #00223d;
 
   /* Accent */
-  --md-accent-fg-color: #bc00dd;
-  --md-accent-fg-color--light: #d100d1;
-  --md-accent-fg-color--dark: #b100e8;
+  --md-accent-fg-color: #da80ff;
+  --md-accent-fg-color--light: #edbcff;
+  --md-accent-fg-color--dark: #cc66f5;
+  --md-accent-fg-color--transparent: #da80ff1a;
+  --md-accent-bg-color: #111;
+  --md-accent-bg-color--light: #111111b3;
 
   /* Links */
   --md-typeset-a-color: var(--md-accent-fg-color);
 }
 
-/* Make active nav tab yellow */
+/* Distinguish inline links even when the accent is hard to see. */
+.md-typeset :is(p, li, h3) a[href]:not(.md-button, .headerlink),
+.md-typeset a.calendar-link {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.md-typeset a[href]:not(.md-button):is(:hover, :focus-visible) {
+  color: var(--md-accent-fg-color--light);
+}
+
+.md-typeset a[href]:focus-visible,
+.scroll-down:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 3px;
+}
+
+/* Active navigation tab */
 .md-tabs__link--active,
 .md-tabs__item--active > .md-tabs__link {
   color: var(--md-accent-fg-color) !important;
@@ -272,12 +292,11 @@
   max-width: 100%;
   height: auto;
   border-radius: 15px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
   filter: brightness(0) invert(1);
-  transition: filter 0.69s ease;
 }
 
-.sponsor-grid a:hover img {
+.sponsor-grid a:is(:hover, :focus-visible) img {
   transform: scale(1.05);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
   filter: none;
@@ -333,16 +352,8 @@
   background: #111;
   border-radius: 15px;
   overflow: hidden;
-  cursor: pointer;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
   margin-bottom: 20px;
   min-height: 180px;
-  position: relative; /* for icons positioning */
-}
-
-.lead-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
 }
 
 /* Leader image */
@@ -384,28 +395,34 @@
   color: #fff;
   font-size: 0.88rem;
   line-height: 1.3;
-  margin-bottom: 30px; /* space for icons */
+  margin-bottom: 0;
 }
 
 /* Social icons container */
 .lead-card .lead-info .socials {
-  position: absolute;
-  bottom: 15px;
-  right: 20px;
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 10px;
+  margin-top: auto;
+  padding-top: 10px;
 }
 
 /* Social icons */
 .lead-card .lead-info .socials a {
   color: var(--md-accent-fg-color);
-  font-size: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  min-height: 32px;
+  line-height: 1;
+  border-radius: 4px;
   transition: transform 0.2s ease, color 0.2s ease;
 }
 
 .lead-card .lead-info .socials a:hover {
-  transform: scale(1.2);
-  color: var(--md-accent-fg-color--light);
+  transform: scale(1.1);
 }
 
 .socials .personal-website::before {
@@ -436,10 +453,11 @@
     position: relative;
   }
   .lead-card .lead-info .socials {
-    position: relative;
-    bottom: auto;
-    right: auto;
-    margin-top: 10px;
+    justify-content: flex-start;
+  }
+  .lead-card .lead-info .socials a {
+    min-width: 44px;
+    min-height: 44px;
   }
 }
 
@@ -448,7 +466,6 @@
   gap: 15px;
   display: inline-grid;
   grid-template-columns: 1fr 1fr 1fr;
-  grid-auto-flow: column row;
 }
 
 /* Sub Leader card container */
@@ -459,16 +476,9 @@
   background: #111;
   border-radius: 15px;
   overflow: hidden;
-  cursor: pointer;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
   margin-bottom: 20px;
   min-height: 180px;
   position: relative; /* for icons positioning */
-}
-
-.sub-lead-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
 }
 
 /* Leader image */

@@ -29,4 +29,4 @@ Our Google Calendar keeps track of meetings, deadlines, and events so you'll alw
 
 <iframe title="UCSC Rocket Team calendar" data-calendar="https://calendar.google.com/calendar/embed?src=3146toisnfhjbq2csupr8e6rjo%40group.calendar.google.com&amp;ctz=America%2FLos_Angeles" loading="lazy" style="border: 0; width: 100%" height="600"></iframe>
 
-<a href="https://calendar.google.com/calendar/embed?src=3146toisnfhjbq2csupr8e6rjo%40group.calendar.google.com&amp;ctz=America%2FLos_Angeles">Open in Google Calendar</a>
+<a class="calendar-link" href="https://calendar.google.com/calendar/embed?src=3146toisnfhjbq2csupr8e6rjo%40group.calendar.google.com&amp;ctz=America%2FLos_Angeles">Open in Google Calendar</a>
