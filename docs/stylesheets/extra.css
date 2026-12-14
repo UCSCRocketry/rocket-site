@@ -698,3 +698,22 @@
 .avionics-page .vehicle-gallery strong { display:block; margin-top:.65rem; font-size:1.1rem; }
 .avionics-page .vehicle-gallery span { color:#c8c8d2; }
 .avionics-page .vehicle-join p { overflow-wrap:anywhere; }
+
+.electrical-history { margin:2.5rem 0 3rem; }
+.electrical-history p { max-width:68ch; }
+.electrical-page .electrical-history ol { list-style:none; padding:0; margin:1.6rem 0 0; display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+.electrical-page .electrical-history li { margin:0; padding:.9rem 0 0; border-top:2px solid #ffffff40; display:grid; gap:.2rem; }
+.electrical-history li:last-child { border-color:var(--md-accent-fg-color); }
+.electrical-history li :is(a,strong) { font-size:1.18rem; font-weight:600; }
+.electrical-history li span { color:#c8c8d2; font-size:.84rem; }
+.electrical-page :is(#boards,article) { scroll-margin-top:5rem; }
+.electrical-page article { display:grid; grid-template-columns:38% 1fr; align-items:center; gap:clamp(1rem,4vw,3rem); padding:1.6rem 0; border-top:1px solid #ffffff30; }
+.electrical-page article img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:contain; background:#10121a; border-radius:.75rem; }
+.electrical-page article h3 { font-size:1.55rem; margin:.2rem 0; }
+.electrical-page article a { display:inline-block; margin-top:1rem; font-weight:600; }
+.electrical-page .vehicle-join { margin-top:1rem; overflow-wrap:anywhere; }
+@media(max-width:740px) {
+  .electrical-page .electrical-history ol,.electrical-page article { grid-template-columns:1fr; }
+  .electrical-page .electrical-history li { padding:0 0 0 1rem; border-left:2px solid #ffffff40; border-top:0; }
+  .electrical-page .electrical-history li:last-child { border-left-color:var(--md-accent-fg-color); }
+}
