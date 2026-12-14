@@ -35,7 +35,7 @@ hide:
 <a href="projects/vehicle/"><img loading="lazy" src="assets/home/far-launch2026.webp" alt="">Vehicle →</a>
 <a href="projects/payload/"><img loading="lazy" src="assets/home/payload.webp" alt="">Payload →</a>
 <a href="projects/avionics/"><img loading="lazy" src="assets/projects/blaze-nt.webp" alt="">Avionics →</a>
-<a href="projects/simulations/"><img loading="lazy" src="assets/projects/simulations.svg" alt="">Simulations →</a>
+<a href="projects/simulations/"><img loading="lazy" src="assets/simulations/fin-3.webp" alt="">Simulations →</a>
 </div>
 <a href="projects/">Explore all projects →</a>
 </section>

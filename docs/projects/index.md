@@ -33,7 +33,7 @@ hide:
 <span>The team develops BlazeLink, our new flight computer, along with the software that records flight data and displays it for the crew on the ground.</span>
 </a>
 <a href="simulations/">
-<img loading="lazy" src="../assets/projects/simulations.svg" alt="">
+<img loading="lazy" src="../assets/simulations/fin-3.webp" alt="">
 <strong>Simulations →</strong>
 <span>The team uses computer models to explore questions from the other three teams. Members compare predictions with measurements and share the results.</span>
 </a>

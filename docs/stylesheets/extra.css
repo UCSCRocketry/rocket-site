@@ -733,3 +733,29 @@
   .software-page .vehicle-hero figure { padding:0 1rem 1rem; }
   .software-history { grid-template-columns:1fr; gap:1.3rem; }
 }
+
+.sim-page .vehicle-hero { grid-template-columns:46% 54%; }
+.sim-page .vehicle-hero h1 { font-size:clamp(2rem,5vw,3.4rem); }
+.sim-viewer { min-width:0; align-self:center; margin:0; border:none; padding:1rem 1rem 1rem 0; }
+.sim-hidden { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap; }
+.sim-images img { display:none; height:auto; border-radius:.6rem; }
+#fin-a:checked ~ .sim-images img:nth-child(1),
+#fin-b:checked ~ .sim-images img:nth-child(2),
+#fin-c:checked ~ .sim-images img:nth-child(3) { display:block; }
+.sim-controls { display:grid; grid-template-columns:repeat(3,1fr); margin-top:.65rem; gap:.4rem; }
+.sim-controls label { display:grid; place-items:center; min-height:44px; font-size:clamp(.7rem,1.5vw,.85rem); font-weight:600; background:#292c38; border-radius:.35rem; cursor:pointer; }
+.sim-controls label:hover { background:#433653; }
+#fin-a:checked ~ .sim-controls [for="fin-a"],
+#fin-b:checked ~ .sim-controls [for="fin-b"],
+#fin-c:checked ~ .sim-controls [for="fin-c"] { background:var(--md-accent-fg-color); color:#14111c; }
+#fin-a:focus-visible ~ .sim-controls [for="fin-a"],
+#fin-b:focus-visible ~ .sim-controls [for="fin-b"],
+#fin-c:focus-visible ~ .sim-controls [for="fin-c"] { outline:2px solid white; outline-offset:2px; }
+.sim-current { margin:2.5rem 0; max-width:68ch; }
+.sim-work { display:grid; grid-template-columns:1fr 1fr; gap:2rem; padding:2rem 0 2.5rem; border-top:1px solid #ffffff38; }
+.sim-work img { display:block; width:100%; height:auto; border-radius:.65rem; margin-bottom:1rem; }
+.sim-work a { display:inline-block; margin-top:1rem; font-weight:600; }
+@media(max-width:800px) {
+  .sim-page .vehicle-hero,.sim-work { grid-template-columns:1fr; }
+  .sim-viewer { padding:0 .8rem .8rem; }
+}
