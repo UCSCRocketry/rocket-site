@@ -99,6 +99,7 @@ nav:
       - Payload: projects/payload.md
       - Avionics: projects/avionics.md
       - Avionics Electrical: projects/avionics-electrical.md
+      - Avionics Software: projects/avionics-software.md
       - Simulations: projects/simulations.md
   - Leadership:
       - leadership/index.md

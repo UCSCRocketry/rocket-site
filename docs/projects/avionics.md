@@ -31,8 +31,7 @@ hide:
 <div>
 <h3>Software</h3>
 <p>Part of our code runs on the rocket. The rest runs on the ground, where we turn the incoming data into charts the team can read as the flight unfolds.</p>
-<a href="https://github.com/UCSCRocketry/blaze-software">Flight software ↗</a>
-<a href="https://github.com/UCSCRocketry/ground-control">Ground Control ↗</a>
+<a href="../avionics-software/">Explore software →</a>
 </div>
 </div>
 </section>
