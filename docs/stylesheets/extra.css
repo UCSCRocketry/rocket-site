@@ -636,3 +636,33 @@
   .chroma small { color:#edbcff; font-size:.67rem; letter-spacing:.02em }
   .projects-overview section + section { margin-top:2rem }
 }
+
+.vehicle-page { max-width:55rem; margin:0 auto 3rem; }
+.vehicle-page .vehicle-back { font-size:.8rem; display:inline-block; margin-bottom:1rem; }
+.vehicle-page small { color:var(--md-accent-fg-color); font-size:.72rem; letter-spacing:.09em; text-transform:uppercase; font-weight:600; }
+.vehicle-page p { font-size:clamp(.88rem,1.6vw,1rem); line-height:1.55; margin:.7rem 0 0; }
+.vehicle-page h2 { margin:.35rem 0 .75rem; font-size:clamp(1.45rem,3.5vw,2rem); line-height:1.15; letter-spacing:-.03em; }
+.vehicle-hero { display:grid; grid-template-columns:42% 58%; background:#11131b; border-radius:1rem; overflow:hidden; }
+.vehicle-hero > div { align-self:center; padding:clamp(1.3rem,4vw,2.4rem); }
+.vehicle-page .vehicle-hero h1 { color:#fff; margin:.3rem 0 .7rem; font-size:clamp(2.6rem,6vw,4rem); line-height:1; letter-spacing:-.04em; }
+.vehicle-hero a { display:inline-block; margin-top:1.25rem; font-weight:600; }
+.vehicle-hero img { width:100%; height:100%; object-fit:cover; }
+.vehicle-current { display:grid; grid-template-columns:1fr 1fr; gap:3rem; margin:3rem 0; }
+.vehicle-gallery { border-top:1px solid #ffffff30; padding-top:2rem; }
+.vehicle-gallery > div { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin:1.4rem 0 3rem; }
+.vehicle-gallery figure { margin:0; display:block; }
+.vehicle-gallery img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:.6rem; }
+.vehicle-gallery figcaption { margin:.55rem 0 0; color:#c8c8d2; font-size:.8rem; font-style:normal; text-align:left; }
+.vehicle-join { display:flex; align-items:center; gap:2rem; justify-content:space-between; scroll-margin-top:4rem; background:#12141b; padding:clamp(1.1rem,4vw,2.4rem); border-radius:1rem; }
+.vehicle-join div { max-width:33rem; }
+.vehicle-join .vehicle-calendar { flex:none; background:var(--md-accent-fg-color); color:#14111c; padding:.7rem 1rem; font-weight:700; border-radius:.4rem; }
+.vehicle-page .vehicle-calendar[href]:is(:hover,:focus-visible) { background:#edbcff; color:#14111c; }
+@media(max-width:800px) {
+  .vehicle-hero,.vehicle-current { grid-template-columns:1fr; gap:0; }
+  .vehicle-hero img { height:auto; }
+  .vehicle-current { margin:2rem 0; gap:1.6rem; }
+  .vehicle-join { flex-direction:column; align-items:flex-start; gap:1rem; }
+}
+@media(max-width:640px) {
+  .vehicle-gallery > div { grid-template-columns:1fr; gap:1.25rem; margin-bottom:2rem; }
+}

@@ -1,31 +1,54 @@
-# Vehicle
+---
+title: Vehicle
+hide:
+  - navigation
+  - toc
+  - footer
+---
 
-The Vehicle Systems Team leads the design, manufacturing, and testing of the
-main launch vehicle, including critical components like the airframe, fins, and
-propulsion system. Our team prioritizes structural integrity, propulsion
-efficiency, and overall flight readiness throughout each stage of the design and
-building process.
+<div class="vehicle-page">
+<a class="vehicle-back" href="../">← All projects</a>
+<section class="vehicle-hero">
+<div>
+<small>Competition subteam</small>
+<h1>Vehicle</h1>
+<p>We build the structure of UCSC’s competition rocket and bring the other teams’ work together inside it.</p>
+<a href="#get-involved">Join Vehicle ↓</a>
+</div>
+<img src="../../assets/vehicle/workshop.webp" width="1440" height="1080" alt="Five Vehicle team members around a workbench in the shop">
+</section>
 
-Clear and consistent communication with other teams is essential to the smooth
-integration of subsystems within the final launch vehicle. We prioritize the
-safe housing and deployment of the Payload while accommodating space and
-functionality for student-developed avionics, ensuring a successful performance
-during the competition flight. 
+<section class="vehicle-current">
+<div>
+<small>IREC 2027 · Team 225</small>
+<h2>Building Chroma</h2>
+<p>Our current project is Chroma, our entry in the 30K COTS division. This fall, the team started work on a smaller version of the rocket.</p>
+<p>Vehicle members work with <a href="../payload/">Payload</a> and <a href="../avionics/">Avionics</a> to make room for the camera experiment and electronics. We also work with <a href="../simulations/">Simulations</a> to compare computer models with test results.</p>
+</div>
+<div>
+<small>Across subteams</small>
+<h2>Recovery</h2>
+<p>After the flight, we want to bring both the rocket and the experiment back in good condition. Vehicle and Payload members share that responsibility.</p>
+<p>If you’re interested in both teams, recovery is a good place to start. Ask about it at either team’s next meeting.</p>
+</div>
+</section>
 
+<section class="vehicle-gallery">
+<small>Midland, Texas · June 2025</small>
+<h2>Our first year at IREC</h2>
+<div>
+<figure><img loading="lazy" src="../../assets/vehicle/irec25-0.webp" alt="Students gathered at a table with the competition rocket"><figcaption>Inside the team tent</figcaption></figure>
+<figure><img loading="lazy" src="../../assets/vehicle/irec25-3.webp" alt="Students working together outdoors at the launch range"><figcaption>Out on the range</figcaption></figure>
+<figure><img loading="lazy" src="../../assets/vehicle/irec25-2.webp" alt="UCSC students posing with the red competition rocket"><figcaption>The 2025 competition team</figcaption></figure>
+</div>
+</section>
 
-## Recovery
-
-The Recovery Subteam is a specialized branch of the Vehicle Team focused on
-designing, testing, and implementing systems to ensure the safe return of rocket
-components post-flight. Our primary objective is to minimize damage during
-descent and landing, enabling the reuse of critical components and enhancing
-overall mission sustainability.
-
-## Skills Used
-
-<div class='skills-grid'>
-    <p>Computer Aid Design</p>
-    <p>OpenRocket</p>
-    <p>3D Modelling and Printing</p>
-    <p>Flight Simulations</p>
+<section class="vehicle-join" id="get-involved">
+<div>
+<h2>Join Vehicle</h2>
+<p>Interested in computer-aided design (CAD), 3D printing or hands-on shop work? Tell us what you’d like to try in <a href="https://rocketslug.slack.com/archives/C7F3CLWNQ">#vehicle</a> on Slack.</p>
+<p>Complete your <a href="../../#join">Slugworks training and walkthrough</a> before your first visit to the shop.</p>
+</div>
+<a class="vehicle-calendar" href="../../internal/#calendar">Meeting calendar →</a>
+</section>
 </div>
