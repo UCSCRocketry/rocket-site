@@ -598,3 +598,41 @@
 .home-actions a { padding:.7rem .55rem; font-size:.72rem }
 .hero-content { padding-bottom:3.5rem }
 }
+
+.projects-overview { max-width:55rem; margin:1rem auto 4rem }
+.projects-overview section { scroll-margin-top:4rem }
+.projects-overview section + section { margin-top:3rem }
+.projects-overview .chroma {
+  padding:clamp(1.1rem,5vw,3.5rem); border-radius:1rem;
+  background:linear-gradient(90deg,#101019 5%,#101019ef 38%,transparent 87%),
+    repeating-radial-gradient(ellipse 48% 130% at 100% -24%,transparent 0 7px,#fff3 8px,transparent 9px),
+    radial-gradient(ellipse 48% 130% at 100% -24%,#161329 36%,#3583bf 58%,#99dbeb 62%,#994ae5 75%,#e288b7 84%,#6337aa 91%,#101019 112%);
+}
+.chroma small { color:var(--md-accent-fg-color); font-size:.75rem; font-weight:600; letter-spacing:.07em }
+.projects-overview .chroma h1 { font-size:clamp(2.6rem,8vw,5rem); line-height:1; letter-spacing:-.045em; color:white; margin:.6rem 0 1rem }
+.projects-overview p { max-width:65ch; font-size:clamp(.9rem,1.6vw,1rem) }
+.projects-overview .chroma p { max-width:27rem; margin-bottom:1.5rem; color:#fff }
+.projects-overview a { font-weight:600 }
+.projects-overview h2 { font-size:clamp(1.4rem,3.4vw,2rem); margin:0 0 1.2rem; letter-spacing:-.03em }
+.project-cards,.rd-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem }
+.project-cards a { display:block; border-radius:.7rem; background:#13151e; overflow:hidden }
+.project-cards a:hover { background:#181924 }
+.project-cards img { width:100%; height:clamp(9rem,19vw,13rem); object-fit:cover; display:block; background:#0d0e14 }
+.project-cards img[src$="blaze-nt.webp"] { object-fit:contain }
+.project-cards strong { display:block; padding:1rem 1.15rem .35rem; font-size:1.25rem }
+.project-cards span { display:block; padding:0 1.15rem 1.3rem; color:#e4e2ec; font-size:.9rem; font-weight:400 }
+.rd-pair div,.season { border-top:1px solid #ffffff38; padding-top:1rem }
+.rd-pair h3 { margin:0; font-size:1.15rem }
+.rd-pair p { margin:.5rem 0 0 }
+.season { display:grid; grid-template-columns:28% 1fr; padding-block:1rem; gap:.5rem }
+@media(max-width:900px) {
+  .projects-overview .chroma { background-size:145% 100%; background-position:35% center }
+  .projects-overview .chroma p { width:80% }
+}
+@media(max-width:680px) {
+  .project-cards,.rd-pair { grid-template-columns:1fr; gap:1rem }
+  .projects-overview .chroma { padding-top:5rem; background-size:100% 100%,100% 65%,100% 65%; background-position:top; background-repeat:no-repeat; background-color:#101019; background-image:linear-gradient(180deg,transparent,#101019 5rem),repeating-radial-gradient(ellipse 65% 90% at 80% -18%,transparent 0 7px,#fff3 8px,transparent 9px),radial-gradient(ellipse 65% 90% at 80% -18%,#161329 36%,#3583bf 58%,#99dbeb 62%,#994ae5 75%,#e288b7 84%,#6337aa 91%,#101019 112%) }
+  .projects-overview .chroma p { width:100% }
+  .chroma small { color:#edbcff; font-size:.67rem; letter-spacing:.02em }
+  .projects-overview section + section { margin-top:2rem }
+}
