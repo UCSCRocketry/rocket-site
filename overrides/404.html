@@ -1,0 +1,9 @@
+{% extends "main.html" %}
+
+{% block htmltitle %}<title>Page not found | {{ config.site_name }}</title>{% endblock %}
+
+{% block content %}
+  <h1>404 – Page not found</h1>
+  <p><a href="/">Return home</a> · <a href="/projects/">Explore projects</a> · <a href="/internal/">Member resources</a></p>
+  <img src="https://http.cat/images/404.jpg" width="750" height="600" alt="404 Page Not Found">
+{% endblock %}

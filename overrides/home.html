@@ -2,45 +2,37 @@
 
 {% block tabs %}
   {{ super() }}
-<style>
-.md-search {
-  display: none !important;
-}
-</style>
-<section class="hero-container">
+  <section class="hero-container">
     <div class="hero-image"></div>
     <div class="hero-content">
-      <h1 id="typing">      {{config.extra.tagline }}</h1>      </div>
-
-    <div class="scroll-down">
-      <span></span>
+      <h1 id="typing" aria-label="{{ config.extra.tagline }}">{{ config.extra.tagline }}</h1>
+      <nav class="home-actions" aria-label="Team shortcuts"><a href="#join">Join the Team</a><a href="#projects">Our Projects</a></nav>
     </div>
+    <a class="scroll-down" href="#team" aria-label="About the team">
+      <span></span>
+    </a>
   </section>
   <script>
-document.addEventListener("DOMContentLoaded", () => {
-  const text = {{ config.extra.tagline | tojson }};
-  const target = document.getElementById("typing");
-
-  let index = 0;
-      let a = 0;
-  target.textContent = "";
+    (() => {
+      const target = document.getElementById("typing");
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const text = target.textContent;
+      let index = 0;
+      target.classList.add("typing");
       function typeNextChar() {
-        while (target.textContent.endsWith("|") && (a === 15 || index <= text.length - 1)){
-          target.textContent = target.textContent.slice(0, -1);
-        }
+        if (!target.isConnected) return;
+        target.textContent = text.slice(0, ++index);
         if (index < text.length) {
-          target.textContent += text.charAt(index++);
-          target.textContent += "|";
+          setTimeout(typeNextChar, text[index - 1] === "," ? 500 : 70);
         } else {
-        if (a === 0 && !target.textContent.endsWith("|")) {
-          target.textContent += "|";
+          target.classList.remove("typing");
         }
-        if (++a > 20) a = 0;
-      }
-        setTimeout(typeNextChar, text.charAt(index) === "," ? 500 : 70);
       }
       typeNextChar();
-    });
+    })();
   </script>
 {% endblock %}
 
+{% block content %}
+  {{ page.content }}
+{% endblock %}
