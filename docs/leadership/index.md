@@ -62,20 +62,9 @@
       </a>
     {% endif %}
     {% if lead.socials.website %}
-      <a href="{{ lead.socials.website }}" target="_blank">
-
-<span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" role="img" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 C13.2 6 13.2 18 12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 C10.8 6 10.8 18 12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4 9 C8 8 16 8 20 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4 15 C8 16 16 16 20 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 L12 21" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" />
-</svg>
-</span>
-        </a>
-      {% endif %}
+      <a class="personal-website" href="{{ lead.socials.website | e }}" target="_blank" rel="noopener"
+         aria-label="{{ lead.name | e }}’s personal website" title="Personal website"></a>
+    {% endif %}
 
     {% if lead.socials.instagram %}
       <a href="{{ lead.socials.instagram }}" target="_blank">
@@ -187,20 +176,9 @@
       </a>
     {% endif %}
     {% if lead.socials.website %}
-      <a href="{{ lead.socials.website }}" target="_blank">
-
-<span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" role="img" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 C13.2 6 13.2 18 12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 C10.8 6 10.8 18 12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4 9 C8 8 16 8 20 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4 15 C8 16 16 16 20 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 L12 21" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" />
-</svg>
-</span>
-        </a>
-      {% endif %}
+      <a class="personal-website" href="{{ lead.socials.website | e }}" target="_blank" rel="noopener"
+         aria-label="{{ lead.name | e }}’s personal website" title="Personal website"></a>
+    {% endif %}
 
     {% if lead.socials.instagram %}
       <a href="{{ lead.socials.instagram }}" target="_blank">
@@ -313,21 +291,9 @@
       </a>
     {% endif %}
     {% if lead.socials.website %}
-      <a href="{{ lead.socials.website }}" target="_blank">
-
-<span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" role="img" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 C13.2 6 13.2 18 12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 C10.8 6 10.8 18 12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4 9 C8 8 16 8 20 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4 15 C8 16 16 16 20 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 L12 21" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" />
-</svg>
-</span>
-
-        </a>
-      {% endif %}
+      <a class="personal-website" href="{{ lead.socials.website | e }}" target="_blank" rel="noopener"
+         aria-label="{{ lead.name | e }}’s personal website" title="Personal website"></a>
+    {% endif %}
 
     {% if lead.socials.instagram %}
       <a href="{{ lead.socials.instagram }}" target="_blank">
@@ -469,21 +435,9 @@
       </a>
     {% endif %}
     {% if lead.socials.website %}
-      <a href="{{ lead.socials.website }}" target="_blank">
-
-<span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" role="img" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 C13.2 6 13.2 18 12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 C10.8 6 10.8 18 12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4 9 C8 8 16 8 20 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4 15 C8 16 16 16 20 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 L12 21" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" />
-</svg>
-</span>
-
-        </a>
-      {% endif %}
+      <a class="personal-website" href="{{ lead.socials.website | e }}" target="_blank" rel="noopener"
+         aria-label="{{ lead.name | e }}’s personal website" title="Personal website"></a>
+    {% endif %}
 
     {% if lead.socials.instagram %}
       <a href="{{ lead.socials.instagram }}" target="_blank">
@@ -608,21 +562,9 @@
       </a>
     {% endif %}
     {% if lead.socials.website %}
-      <a href="{{ lead.socials.website }}" target="_blank">
-
-<span style="width:24px; height:24px; display:inline-block; vertical-align:middle;">
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" role="img" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 C13.2 6 13.2 18 12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 C10.8 6 10.8 18 12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4 9 C8 8 16 8 20 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4 15 C8 16 16 16 20 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 3 L12 21" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" />
-</svg>
-</span>
-
-        </a>
-      {% endif %}
+      <a class="personal-website" href="{{ lead.socials.website | e }}" target="_blank" rel="noopener"
+         aria-label="{{ lead.name | e }}’s personal website" title="Personal website"></a>
+    {% endif %}
 
     {% if lead.socials.instagram %}
       <a href="{{ lead.socials.instagram }}" target="_blank">

@@ -408,6 +408,17 @@
   color: var(--md-accent-fg-color--light);
 }
 
+.socials .personal-website::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+  background-color: currentColor;
+  -webkit-mask: url("../assets/icons/globe.svg") center / contain no-repeat;
+  mask: url("../assets/icons/globe.svg") center / contain no-repeat;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .lead-card {
