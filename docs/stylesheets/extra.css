@@ -817,3 +817,28 @@
 .roster-card img.roster-abbi { object-position:50% 0; }
 .roster-card img.roster-alejandro { object-position:50% 12%; }
 .projects-overview :is(#research-development,#certification) { scroll-margin-top:4rem; }
+
+.alumni-page .alumni-back { display:inline-block; font-size:.83rem; margin-bottom:1rem; }
+.alumni-page header { margin-bottom:1rem; }
+.alumni-page .alumni-update { padding:.65rem .95rem; border-radius:.45rem; background:var(--md-accent-fg-color); color:#12131a; }
+.alumni-page .alumni-update:is(:hover,:focus-visible) { background:#efcaff; color:#12131a; }
+@media(min-width:1001px) {
+ .alumni-page section:first-of-type .roster-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+ .alumni-page section:first-of-type .roster-card :is(img,.alumni-initials) { aspect-ratio:1.4; }
+}
+.alumni-page .roster-card .alumni-initials { display:grid; place-items:center; aspect-ratio:1; background:linear-gradient(145deg,#392953,#211834); font-size:clamp(1.8rem,4vw,3rem); color:#efcaff; font-weight:600; }
+.alumni-page .roster-card p + p { margin-top:.15rem; }
+.alumni-history { display:grid; grid-template-columns:1fr 1fr; gap:2rem; }
+.alumni-history p { margin:.6rem 0 0; padding-top:.6rem; border-top:1px solid #ffffff24; display:flex; justify-content:space-between; gap:.4rem; flex-wrap:wrap; font-size:.86rem; }
+.alumni-history span { color:#e3b7ff; }
+.alumni-page .alumni-footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding:1.5rem; border-radius:.75rem; background:#11131b; border:none; }
+.alumni-footer p,.alumni-page .alumni-footer h2 { margin:0; }
+@media(max-width:1000px) {
+ .alumni-page .roster-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media(max-width:700px) {
+ .alumni-page .roster-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .alumni-history { grid-template-columns:1fr; gap:1.3rem; }
+}
+.alumni-page img.roster-merrick,.alumni-page img.roster-dayton { object-position:50% 56%; }
+.alumni-page img.roster-marcus { object-position:50% 0; }
